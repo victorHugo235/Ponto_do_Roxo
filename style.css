@@ -1,0 +1,52 @@
+:root{--bg:#1b0a30;--bg2:#2a1048;--neon:#c44dff;--lilac:#e9c7ff;--white:#fff;--text:#f6ecff;--muted:#cdb4e6;--ninho:#f3e3b3;--choc:#6b3b22;--morango:#e0305a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Baloo 2",system-ui,sans-serif;font-size:18px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(27,10,48,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--neon)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header b{font-size:22px;font-weight:800}
+header b span{color:var(--neon)}
+nav a{text-decoration:none;margin-left:18px;font-weight:700}
+nav a:hover{color:var(--neon)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.hero{text-align:center;padding:36px 0 56px;background:radial-gradient(circle at 50% 30%,var(--bg2),var(--bg) 70%)}
+.hero .wrap{display:grid;grid-template-columns:1fr;align-items:center;column-gap:44px}.hero .shot,.hero .wrap>img{grid-column:1;grid-row:1}.hero .shot{position:relative;border-radius:32px;overflow:hidden;border:2px solid rgba(196,77,255,.55);box-shadow:0 24px 60px rgba(196,77,255,.3)}.hero .shot img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.hero .nb{position:absolute;top:14px;left:14px;margin:0;font-size:14px}.hero .wrap>img{width:116px;height:116px;border-radius:50%;object-fit:cover;align-self:end;justify-self:start;margin:0 0 -24px 14px;z-index:2;box-shadow:0 0 0 3px var(--neon),0 10px 30px rgba(0,0,0,.55)}.hero .btn{justify-self:center}@media(min-width:800px){.hero .wrap{grid-template-columns:1.05fr 1fr;text-align:left}.hero .shot,.hero .wrap>img{grid-column:2;grid-row:1/span 3}.hero h1,.hero p,.hero .btn{grid-column:1;justify-self:start}.hero h1{margin-top:0}.hero h1::after{margin-left:0}.hero p{margin-left:0}.hero .wrap>img{margin:0 0 -24px -24px}}
+.hero h1{font-size:clamp(32px,7vw,58px);line-height:1.08;margin:30px 0 14px;font-weight:800;letter-spacing:-.01em;text-wrap:balance;color:#fff;text-shadow:0 0 28px rgba(196,77,255,.55)}.hero h1::after{content:"";display:block;width:90px;height:4px;border-radius:4px;background:var(--neon);margin:16px auto 0;box-shadow:0 0 14px var(--neon)}
+.hero p{margin:0 auto 24px;max-width:34ch;color:var(--muted)}
+.btn{display:inline-block;background:var(--neon);color:#1b0a30;font:800 18px "Baloo 2",sans-serif;padding:10px 26px;border-radius:999px;border:0;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #7d22b3}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7d22b3}
+.tag{font-family:Pacifico,cursive;color:var(--neon);font-size:22px;margin:0}
+section{padding:56px 0}
+h2{font-size:clamp(28px,5vw,40px);margin:4px 0 8px;line-height:1.15;font-weight:800}
+.lead{color:var(--muted);margin:0 0 28px;max-width:52ch}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--bg2);border:2px solid #4a2275;border-radius:24px;padding:22px}
+.card:nth-child(2){border-radius:24px 24px 60px 24px}
+.dot{width:64px;height:84px;border-radius:14px 14px 18px 18px;border-top:14px solid #111;margin-bottom:12px;background:linear-gradient(180deg,var(--c1) 0 33%,#5b1d8f 33% 55%,var(--c1) 55% 78%,#5b1d8f 78%)}
+.card h3{margin:0;font-size:24px;font-weight:800}
+.card p{margin:4px 0 14px;color:var(--muted)}
+.sizes{list-style:none;padding:0;margin:0 0 16px}.sizes li{display:flex;justify-content:space-between;border-top:1px dashed #5b2f8c;padding:6px 0}.sizes li:last-child{border-bottom:1px dashed #5b2f8c}.sizes b{color:var(--lilac)}.card .btn{width:100%;text-align:center}.addons{list-style:none;padding:0;margin:0;display:grid;gap:0 40px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.addons li{display:flex;justify-content:space-between;border-bottom:1px dashed #5b2f8c;padding:8px 0}.addons b{color:var(--lilac)}.alt .card{background:var(--bg)}fieldset{border:0;padding:0;margin:0 0 14px}legend{padding:0}.chk{display:flex;justify-content:space-between;padding:4px 0}.info{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:800px;margin:20px auto}.info div{background:var(--bg2);border-radius:18px;padding:14px}.info b{display:block;color:var(--lilac)}
+.alt{background:var(--bg2)}
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;padding-left:54px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:40px;height:40px;border-radius:50%;background:var(--neon);color:#1b0a30;font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--muted)}
+footer{text-align:center;padding:40px 20px 56px;border-top:2px solid var(--neon)}
+footer p{margin:4px 0;color:var(--muted)}
+.prices{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}.prices div{background:var(--neon);color:#1b0a30;border-radius:18px;padding:6px 26px;text-align:center;font-weight:700}.prices b{display:block;font-size:32px;line-height:1.1;font-weight:800}.flav{list-style:none;margin:0;padding:0}.flav li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px dashed #5b2f8c}.flav .go{display:flex;gap:6px}.flav a{font:700 14px "Baloo 2",sans-serif;background:var(--neon);color:#1b0a30;text-decoration:none;padding:1px 12px;border-radius:999px}.flav em{background:#ffc928;color:#1b0a30;font-style:normal;font-weight:800;font-size:13px;padding:0 8px;border-radius:999px;margin-right:6px}.card h3.grp{margin-bottom:6px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}.brand{gap:10px}.brand svg{width:40px;height:40px;filter:drop-shadow(0 4px 12px rgba(196,77,255,.55))}.brand .t{display:flex;flex-direction:column;line-height:.9}.brand .b1{font:700 11px "Baloo 2",sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--lilac);margin-left:2px}.brand .b2{font:800 27px "Baloo 2",sans-serif;letter-spacing:.04em;margin-top:-1px;background:linear-gradient(90deg,#fff,#d77bff);-webkit-background-clip:text;background-clip:text;color:transparent}@media(max-width:560px){nav a{margin-left:12px;font-size:16px}nav a[href="#adicionais"],nav a[href="#contato"],nav a[href="#combos"]{display:none}}
+.total{background:var(--bg2);border:2px solid var(--neon);border-radius:16px;padding:12px 16px;margin-bottom:16px}.total div{display:flex;justify-content:space-between;gap:12px;color:var(--muted)}.total .tt{color:var(--text);font-size:24px;font-weight:800;border-top:1px dashed #5b2f8c;margin-top:6px;padding-top:6px}.total .tt b{color:var(--lilac)}
+.prices small{display:block;font-size:14px;font-weight:700}.prices div{padding:6px 18px}
+.promo{background:linear-gradient(135deg,#40126f,#1b0a30);border-top:2px solid var(--neon);border-bottom:2px solid var(--neon)}.badge{display:inline-block;background:#ffc928;color:#1b0a30;font-weight:800;font-size:13px;padding:0 10px;border-radius:999px;margin-bottom:8px}.card.off{opacity:.75}
+#promoMsg{font-size:clamp(24px,5vw,34px);font-weight:800;color:#ffc928;line-height:1.15;margin-bottom:28px}
+details{margin:0 0 16px}summary{cursor:pointer;font-weight:700;color:var(--lilac);padding:6px 0}
+.rw{display:flex;gap:8px;align-items:center;margin-bottom:10px}.rw i{font-style:normal;font-weight:800;color:var(--neon);min-width:18px;text-align:center}.rw select{flex:1;min-width:0;padding:10px;border-radius:12px;font:inherit;margin:0}.rw select.ct{flex:0 0 92px}
+.tw{overflow-x:auto;border:2px solid #4a2275;border-radius:24px;background:var(--bg2)}table.menu{width:100%;border-collapse:collapse}.menu th{padding:12px 14px;text-align:center;color:#1b0a30;background:var(--neon);font-weight:800}.menu th:first-child{text-align:left}.menu td{padding:10px 14px;border-top:1px dashed #5b2f8c;text-align:center}.menu td:first-child{text-align:left}.menu td a{display:inline-block;min-width:76px;font:700 15px "Baloo 2",sans-serif;color:var(--lilac);border:2px solid var(--neon);border-radius:999px;padding:1px 10px;text-decoration:none}.menu td a:hover{background:var(--neon);color:#1b0a30}.menu em{background:#ffc928;color:#1b0a30;font-style:normal;font-weight:800;font-size:13px;padding:0 8px;border-radius:999px;margin-right:6px}
+.rw{flex-wrap:wrap}.rw select.cs2{flex:1 0 calc(100% - 26px);margin-left:26px}
+.rw.dp{flex-wrap:wrap}.rw.dp .cs{flex:1 1 calc(100% - 30px)}.rw.dp .cs2{flex:1 1 calc(100% - 26px);margin-left:26px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
